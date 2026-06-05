@@ -160,7 +160,7 @@ export default function LandingPage() {
           reviewCount: "12 reviews",          imageSrc: "http://img.b2bpic.net/free-photo/man-woman-discussing-hiring-application-queue-waiting-join-job-interview-meeting-nervous-people-with-employment-papers-cv-having-conversation-office-lobby-work-selection_482257-44175.jpg",          imageAlt: "One-on-one coaching session"},
         {
           id: "coaching-pro",          brand: "Coaching",          name: "Scale Mastermind",          price: "$2,900/mo",          rating: 5,
-          reviewCount: "8 reviews",          imageSrc: "http://img.b2bpic.net/free-photo/side-view-adults-studying-together_23-2150331677.jpg",          alt: "Group coaching session"},
+          reviewCount: "8 reviews",          imageSrc: "http://img.b2bpic.net/free-photo/side-view-adults-studying-together_23-2150331677.jpg",          imageAlt: "Group coaching session"},
         {
           id: "marketing-full",          brand: "Marketing",          name: "Done-For-You Elite",          price: "$5,000/mo",          rating: 5,
           reviewCount: "15 reviews",          imageSrc: "http://img.b2bpic.net/free-photo/marketing-advertising-commercial-strategy-concept_53876-13733.jpg",          imageAlt: "Marketing agency working on campaigns"},
